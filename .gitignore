@@ -1,0 +1,32 @@
+# Shopify specific
+config/settings_data.json
+
+# Node
+node_modules/
+npm-debug.log
+.npm
+
+# System files
+.DS_Store
+*.log
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
+
+# Build directories
+dist/
+build/
+tmp/
+
+# Theme editor settings
+.theme-check.yml
+.shopifyignore
+
+# Local development
+*.development.*
+*.local.*
+.development/
+.local/

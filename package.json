@@ -1,0 +1,26 @@
+{
+  "name": "vaan-goods-theme",
+  "version": "1.0.0",
+  "description": "VaanGoods Shopify Theme",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "theme": "shopify theme",
+    "dev": "shopify theme dev --store geotestsandbox.myshopify.com --theme 152979407098",
+    "pull": "shopify theme pull --store geotestsandbox.myshopify.com --theme 152979407098",
+    "push": "shopify theme push --store geotestsandbox.myshopify.com --theme 152979407098",
+    "preview": "shopify theme open --store geotestsandbox.myshopify.com --theme 152979407098",
+    "check": "shopify theme check"
+  },
+  "keywords": [
+    "shopify",
+    "theme",
+    "ecommerce"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@shopify/cli": "^3.83.1",
+    "@shopify/theme": "^3.58.2"
+  }
+}
